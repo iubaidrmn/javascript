@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Basketball Scoreboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/basketball-scoreboard/basket.css">
+</head>
+<body>
+    <div class="main">
+        <div class="home">
+            <h1>Home</h1>
+            <div id="score-home" class="score">0</div>
+            <button id="one-home" onclick="addOneHome()" class="plus">+1</button>
+            <button id="two-home" onclick="addTwoHome()" class="plus">+2</button>
+            <button id="three-home" onclick="addThreeHome()" class="plus">+3</button>
+        </div>
+
+        <div class="guest">
+            <h1>Guest</h1>
+            <div id="score-guest" class="score">0</div>
+            <button id="one-guest" onclick="addOneGuest()" class="plus">+1</button>
+            <button id="two-guest" onclick="addTwoGuest()" class="plus">+2</button>
+            <button id="three-guest" onclick="addThreeGuest()" class="plus">+3</button>
+        </div>
+    </div>
+
+    <script src="/basketball-scoreboard/basket.js"></script>
+</body>
+</html>
